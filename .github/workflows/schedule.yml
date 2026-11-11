@@ -1,6 +1,6 @@
 name: Daily LINE Schedule Notifier
 
-on:
+#on:
   workflow_dispatch:
   schedule:
     - cron: '23 21 * * *'
